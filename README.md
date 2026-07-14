@@ -4,7 +4,7 @@
 
 ### 💻 Software Developer | 🧪 Software QA Engineer
 
-Software QA Engineer specializing in test automation, API testing, mobile testing, and continuous integration.
+Software QA Engineer specializing in web automation, API testing, mobile testing, and CI/CD. Passionate about building reliable software and continuously learning modern technologies
 </div>
 
 ---
@@ -39,21 +39,18 @@ Software QA Engineer specializing in test automation, API testing, mobile testin
 ### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,supabase,postgres" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,supabase,nextjs" />
 </p>
 
-### DevOps & Tools
+### QA Testing & Other Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=github,githubactions,postman,git,vscode,postgres,dbeaver" />
+<img src="https://skillicons.dev/icons?i=pnpm,npm,github,githubactions,jest,cypress,postman,git,vscode,postgres" />
 </p>
 
+<br>
 
-### Testing & QA
-
-<p>
-<img src="https://skillicons.dev/icons?i=jest,postman" />
-</p>
+**Icons:** [tandpfun/skill-icons](https://github.com/tandpfun/skill-icons)
 
 ---
 
@@ -66,7 +63,7 @@ Modern Playwright framework using:
 - TypeScript
 - Page Object Model
 - Fixtures
-- Allure Reports
+- Allure Report
 - GitHub Actions
 - Cross-browser Testing
 
@@ -80,10 +77,13 @@ Mobile automation framework featuring:
 
 - Appium
 - WebdriverIO
-- Mocha
-- Chai
-- Allure Reports
-- Android Emulator CI
+- Typescript
+- Page Object Model
+- Fixtures
+- Allure Report
+- Slack CI Integration
+- GitHub Actions
+- Android Emulator CI Testing
 
 🔗 https://github.com/encinares16/appium-automation-framework
 
@@ -95,9 +95,9 @@ Mobile automation framework featuring:
 
 ![](https://github-readme-stats.vercel.app/api?username=encinares16&show_icons=true&theme=tokyonight&hide_border=true)
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=encinares16&theme=tokyonight&hide_border=true)
+![](https://github-readme-streak-stats.herokuapp.com/?user=encinares16&theme=react&hide_border=true)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=encinares16&layout=compact&theme=tokyonight&hide_border=true)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=encinares16&layout=compact&theme=react&hide_border=true)
 
 </div>
 
@@ -105,17 +105,20 @@ Mobile automation framework featuring:
 
 ## 📊 Contribution Graph
 
-![](https://github-readme-activity-graph.vercel.app/graph?username=encinares16&theme=tokyo-night)
+![](https://github-readme-activity-graph.vercel.app/graph?username=encinares16&theme=react-dark)
+
+
+Stats & Graphs: [alexandresanlim/Badges4-README.md-Profile-Dynamic](https://github.com/alexandresanlim/Badges4-README.md-Profile-Dynamic)
 
 ---
 
 ## 🎯 Current Focus
 
-- ✅ Building scalable web applications
-- 🤖 Test Automation Frameworks
+- ✅ Building scalable and maintainable automation frameworks
+- 🌐 Web Test Automation
 - 📱 Mobile Test Automation
+- 🔌 API Testing
 - 🚀 CI/CD Pipelines
-- ☁️ Cloud Deployment
 - 🧪 Software Quality Engineering
 
 ---
