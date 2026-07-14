@@ -55,13 +55,6 @@ Software QA Engineer specializing in test automation, API testing, mobile testin
 <img src="https://skillicons.dev/icons?i=jest,postman" />
 </p>
 
-- 🎭 Playwright
-- 📱 Appium
-- 🌐 Jest + Axios
-- 🔥 Postman
-- 📊 Allure Reports
-- 🧪 WebdriverIO
-
 ---
 
 ## 🚀 Featured Projects
@@ -93,28 +86,6 @@ Mobile automation framework featuring:
 - Android Emulator CI
 
 🔗 https://github.com/encinares16/appium-automation-framework
-
----
-
-### 🔌 API Testing Framework
-
-REST API automation with:
-
-- Jest
-- Axios
-- TypeScript
-- CI Integration
-
----
-
-### 🌐 Web Applications
-
-- Next.js
-- React
-- Supabase
-- MySQL/PostgreSQL
-- Authentication
-- Responsive UI
 
 ---
 
@@ -168,8 +139,6 @@ REST API automation with:
 ---
 
 <div align="center">
-
-### ✨ "Quality is never an accident; it is always the result of intelligent effort."
 
 ⭐ Thanks for visiting my profile!
 
