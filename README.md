@@ -89,6 +89,8 @@ Mobile automation framework featuring:
 
 ---
 
+<!--
+
 ## 📈 GitHub Stats
 
 <div align="center">
@@ -112,6 +114,7 @@ Stats & Graphs: [alexandresanlim/Badges4-README.md-Profile-Dynamic](https://gith
 
 ---
 
+-->
 ## 🎯 Current Focus
 
 - ✅ Building scalable and maintainable automation frameworks
